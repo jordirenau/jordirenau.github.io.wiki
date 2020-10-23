@@ -1,0 +1,1 @@
+Otra página de la Wiki que tiene otro contenido.
